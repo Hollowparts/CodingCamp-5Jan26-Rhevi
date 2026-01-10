@@ -43,8 +43,16 @@ function renderTodos() {
 }
 //Function to Remove All Todo Items
 function removeAllTodo() {
+
     todos = [];
     renderTodos();
+
+     const todoList = document.getElementById('todo-list');
+
+      // Clear existing list
+    todoList.innerHTML = '- Nothing -';
+
+
 }
 
 //Function to Filter Todo Items
