@@ -1,7 +1,9 @@
+
 body {
     height: 100vh;
-    justify-items: center;
-    align-content: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
     background: aliceblue;
 }
 
@@ -12,3 +14,4 @@ header {
 ul {
         text-align-last: justify;
 }
+

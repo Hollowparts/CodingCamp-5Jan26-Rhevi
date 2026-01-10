@@ -7,66 +7,86 @@
     <!-- CSS EXTERNAL -->
     <link rel="stylesheet" href="css/style.css">
 
-    <!-- Tailwind css cdn -->
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
 </head>
+
 <body>
     <section class="border rounded p-5 bg-blue-100">
 
-    <!-- HEADER CONTENT -->
-    <header>
-        <H1 class="text font-bold text-3xl">Todo List - Rhevi</H1>
-    </header>
+        <!-- HEADER CONTENT -->
+        <header class="text-center">
+            <h1 class="font-bold text-3xl">Todo List - Rhevi</h1>
+        </header>
 
-    <!-- MAIN CONTENT -->
-    <main>
-        <!-- Form section-->
-        <section>
-            <form class="py-3">
-                <!-- Todo Input -->
-                <input class="bg-white border rounded p-3" type="text" id="todo-input" placeholder="Enter a new todo item">
+        <!-- MAIN CONTENT -->
+        <main>
+            <!-- Form section -->
+            <section>
+                <form class="py-3" onsubmit="return false;">
+                    <input
+                        class="bg-white border rounded p-3"
+                        type="text"
+                        id="todo-input"
+                        placeholder="Enter a new todo item"
+                    >
 
-                <!-- Todo Input -->
-                <input class="bg-white border rounded p-3" type="date" id="todo-date" placeholder="Enter due date">
+                    <input
+                        class="bg-white border rounded p-3"
+                        type="date"
+                        id="todo-date"
+                    >
 
-                 <!-- Add Button -->
-                <button onclick="addTodo()" class="bg-blue-500 hover/:bg-blue-700 text-white font-bold py-3 px-3 rounded px-6
-                "type="button">+</button>
-            </form>
-        </section> 
+                    <button
+                        onclick="addTodo()"
+                        class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded"
+                        type="button"
+                    >
+                        +
+                    </button>
+                </form>
+            </section>
 
-        <!-- Action Section -->
-        <section class="flex justify-between">
-            <!-- Clear All Button -->
-            <button onclick="removeAllTodo()" class="border rounded p-3 bg-red-600 text-white">Clear All</button>
+            <!-- Action Section -->
+            <section class="flex justify-between">
+                <button
+                    onclick="removeAllTodo()"
+                    class="border rounded p-3 bg-red-600 text-white"
+                >
+                    Clear All
+                </button>
 
+                <button
+                    onclick="filterTodoBasedOnDate()"
+                    class="border rounded p-3 px-6 bg-blue-400 text-white"
+                >
+                    Filter
+                </button>
+            </section>
 
-            <!-- Filter Option -->
-            <button onclick="filterTodoBasedOnDate()" class="border rounded p-3 px-6 bg-blue-400 text-white">Filter</button>
-        </section>
+            <!-- Todo List Section -->
+            <section>
+                <header class="flex pt-9 justify-between">
+                    <h1 class="text-xl font-bold">Todo List</h1>
+                    <h1 class="text-xl font-bold">Date</h1>
+                </header>
 
-    
-        <!-- Todo List Section -->
-        <section class="bo">
-            <header class="flex pt-9 justify-between">
-                    <button class="text-xl font-bold">Todo List</button>
-                    <button class="text-xl font-bold ">Date</button>
-            </header>
+                <ul
+                    class="border rounded p-2 bg-white"
+                    id="todo-list"
+                >
+                    <li>- Nothing -</li>
+                </ul>
+            </section>
+        </main>
 
-            <ul class="border rounded p-2 bg-white" id="todo-list">
-                <!-- Todo items will be dynamically added here -->
-                <li>- Nothing -</li>
-            </ul>
-        </section>
-    </main>
+        <!-- FOOTER CONTENT -->
+        <footer>
+            <p class="text-center pt-5">ⓒ 2026 Rhevi's Todo List</p>
+        </footer>
 
-    <!-- FOOTER CONTENT -->
-    <footer>
-        <p class="text-center pt-5">ⓒ 2026 Rhevi's Todo List</p>
-    </footer>
-
-    <!-- JS EXTERNAL -->
-    <script src="js/script.js"></script> 
+        <!-- JS EXTERNAL -->
+        <script src="js/script.js"></script>
     </section>
 </body>
 </html>
