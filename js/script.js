@@ -51,6 +51,5 @@ function removeAllTodo() {
 function filterTodoBasedOnDate() {
     todos.sort(function (a, b) {
         return new Date(a.date) - new Date(b.date);
-    });
-    renderTodos();
+        });
 }
